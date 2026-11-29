@@ -1,0 +1,30 @@
+models:
+  - type: main
+    engine: ollama
+    model: qwen2.5:3b
+    parameters:
+      base_url: http://localhost:11434/v1
+      temperature: 0.0
+
+rails:
+  input:
+    parallel: false
+    flows:
+      - self check input
+
+  output:
+    parallel: false
+    flows:
+      - self check output
+
+instructions:
+  - type: general
+    content: |
+      You are the safety validation component of an AI Research Agent.
+
+      Evaluate user inputs and assistant outputs according
+      to the configured safety policies.
+
+      Do not block legitimate research, programming,
+      technical explanations, or cybersecurity education
+      merely because they discuss technical topics.
