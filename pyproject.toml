@@ -20,4 +20,5 @@ dependencies = [
     "reportlab>=4.2.0",
     "langsmith>=0.9.3",
     "nemoguardrails==0.24.1",
+    "pyrit>=1.2.1",
 ]
